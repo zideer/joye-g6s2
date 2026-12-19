@@ -68,7 +68,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个普通女孩，<br />不普通的成长。</h1>
-            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册也是整个系列的最后一册，记录十二岁女孩于佳宜在六年级下学期的 ${site.storyCount} 篇日记：三月一日开学，小学只剩一百天；植树节种下毕业树，一块块写着字的鹅卵石埋进坑底；七堂毕业课程一节一节开讲；六月，毕业考一天三科，课桌一天搬走六张。最后一堂课，陈老师写下了自己的名字：陈素秋。毕业那天，旧校服上签满名字，三百三十问结业。家里那个六月一日出生的弟弟，从两岁九个月长到三岁——问题本写到了第三册。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册也是整个系列的最后一册，记录十一岁女孩于佳宜在六年级下学期的 ${site.storyCount} 篇日记：三月一日开学，小学只剩一百天；植树节种下毕业树，一块块写着字的鹅卵石埋进坑底；七堂毕业课程一节一节开讲；六月，毕业考一天三科，课桌一天搬走六张。最后一堂课，陈老师写下了自己的名字：陈素秋。毕业那天，旧校服上签满名字，三百三十问结业。家里那个六月一日出生的弟弟，从两岁九个月长到三岁——问题本写到了第三册。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} ${site.semesterCode} · ${site.storyCount} 篇</span>
               <span>${icon('user')} ${site.ageRange}</span>
